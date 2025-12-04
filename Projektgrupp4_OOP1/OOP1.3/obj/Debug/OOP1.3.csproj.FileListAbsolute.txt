@@ -1,0 +1,14 @@
+/Users/majalindstrom 1/Documents/VS Projects/OOP1/OOP1.3/OOP1.3/obj/Debug/OOP1.3.csproj.AssemblyReference.cache
+/Users/majalindstrom 1/Documents/VS Projects/OOP1/OOP1.3/OOP1.3/obj/Debug/OOP1.3.csproj.CoreCompileInputs.cache
+/Users/majalindstrom 1/Documents/VS Projects/OOP1/OOP1.3/OOP1.3/bin/Debug/OOP1.3.exe
+/Users/majalindstrom 1/Documents/VS Projects/OOP1/OOP1.3/OOP1.3/bin/Debug/OOP1.3.pdb
+/Users/majalindstrom 1/Documents/VS Projects/OOP1/OOP1.3/OOP1.3/obj/Debug/OOP1.3.exe
+/Users/majalindstrom 1/Documents/VS Projects/OOP1/OOP1.3/OOP1.3/obj/Debug/OOP1.3.pdb
+/Users/majalindstrom 1/Documents/VS Projects/OOP1/Projektgrupp4_OOP1/OOP1.3/bin/Debug/OOP1.3.exe
+/Users/majalindstrom 1/Documents/VS Projects/OOP1/Projektgrupp4_OOP1/OOP1.3/bin/Debug/OOP1.3.pdb
+/Users/majalindstrom 1/Documents/VS Projects/OOP1/Projektgrupp4_OOP1/OOP1.3/obj/Debug/OOP1.3.csproj.AssemblyReference.cache
+/Users/majalindstrom 1/Documents/VS Projects/OOP1/Projektgrupp4_OOP1/OOP1.3/obj/Debug/OOP1.3.csproj.CoreCompileInputs.cache
+/Users/majalindstrom 1/Documents/VS Projects/OOP1/Projektgrupp4_OOP1/OOP1.3/obj/Debug/OOP1.3.exe
+/Users/majalindstrom 1/Documents/VS Projects/OOP1/Projektgrupp4_OOP1/OOP1.3/obj/Debug/OOP1.3.pdb
+/Users/majaliindstrom/Documents/VS Projects/OOP1/Projektgrupp4_OOP1/OOP1.3/obj/Debug/OOP1.3.exe
+/Users/majaliindstrom/Documents/VS Projects/OOP1/Projektgrupp4_OOP1/OOP1.3/obj/Debug/OOP1.3.pdb
